@@ -1,0 +1,11 @@
+*.db
+.db
+files.db
+go.work
+go.work.sum
+files.*
+files.db-shm
+files.db-wal
+*.log
+*.exe
+*.out
